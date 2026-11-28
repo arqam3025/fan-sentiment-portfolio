@@ -19,4 +19,5 @@ vaderSentiment>=3.3
 textblob>=0.18
 kagglehub>=0.3
 pytest>=8
+mlflow>=3.0
 # exact versions used for the reported results are in requirements-lock.txt

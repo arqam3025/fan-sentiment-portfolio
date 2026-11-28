@@ -269,6 +269,35 @@ It has:
 - scrubbed posts for a selected day
 - a box to score any text live
 
+## Experiment tracking and deployment
+
+**MLflow.** Every next-day sales forecast in `scripts/06_timeseries.py` is logged
+as an MLflow run, 8 in all (2 worlds × 4 feature sets). Each run records the feature
+set, model, evaluation design and final Ridge alpha; the MAE, MAPE, MAE reduction
+and Diebold–Mariano p-value; the git commit; and the fitted model with an input
+example. Runs go to a local SQLite store (`mlflow.db`, not committed). To compare
+them:
+
+```powershell
+.venv\Scripts\mlflow.exe ui --backend-store-uri sqlite:///mlflow.db
+```
+
+Tracking never changes the analysis: with MLflow missing or `FANSENT_MLFLOW=0`,
+the script produces the same `results/timeseries.json`.
+
+**Docker.** The dashboard ships as a slim image (Streamlit, pandas, plotly, no
+torch). The processed data is mounted at run time rather than baked in.
+
+```powershell
+docker build -t fan-sentiment-dashboard .
+docker run --rm -p 8501:8501 -v "${PWD}/data:/app/data:ro" fan-sentiment-dashboard
+docker run --rm fan-sentiment-dashboard python -m pytest -q tests
+```
+
+**CI.** On every push, GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml))
+builds the image, runs the unit tests inside it, and checks that the dashboard
+server starts and passes its health check.
+
 ## Limitations
 
 - **Synthetic text is too regular.** It is template-based, so supervised
@@ -302,7 +331,7 @@ It has:
 ## Repository layout
 
 ```
-fansent/      simulator, post generator, privacy, models, pipeline, evaluation, plot style
+fansent/      simulator, post generator, privacy, models, pipeline, evaluation, plot style, MLflow tracking
 scripts/      00 download Kaggle data · 01 simulate · 02 ingest & privacy · 03 model validation
               04 topics · 05 pipeline · 06 time series & forecasting · 07 robustness · 08 transfer
 app/          Streamlit dashboard
@@ -310,6 +339,7 @@ tests/        unit tests (privacy, simulator, pipeline)
 docs/         SCOPE.md · METHODS.md · ETHICS.md · INTERVIEW_QA.md
 results/      metrics as JSON, figures/
 walkthrough.py   plain-English, step-by-step tour of the results
+Dockerfile, requirements-dashboard.txt, .github/workflows/ci.yml   container image and CI
 ```
 
 ## Reproduce

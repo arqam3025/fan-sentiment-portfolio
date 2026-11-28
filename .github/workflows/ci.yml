@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build image
+        run: docker build -t fan-sentiment-dashboard .
+
+      - name: Unit tests inside the image
+        run: docker run --rm fan-sentiment-dashboard python -m pytest -q tests
+
+      - name: Dashboard server starts and passes its health check
+        run: |
+          docker run -d --name dash -p 8501:8501 fan-sentiment-dashboard
+          for i in $(seq 1 30); do
+            if curl -fs http://localhost:8501/_stcore/health; then echo " healthy"; exit 0; fi
+            sleep 2
+          done
+          docker logs dash
+          exit 1

@@ -24,6 +24,7 @@ from sklearn.preprocessing import StandardScaler
 
 from fansent.config import PROC, RESULTS, FIG
 from fansent.plotstyle import plt, save, C, GREY, INK2
+from fansent.tracking import log_forecast_run
 
 warnings.filterwarnings("ignore")
 t0 = time.time()
@@ -129,6 +130,7 @@ for world in ("effect", "placebo"):
     test_start = pd.Timestamp("2024-07-01")
     months = pd.date_range(test_start, f.date.max(), freq="MS")
     preds = {}
+    last_fit = {}                                              # final refit per feature set, for MLflow
     for name, parts in feats.items():
         X = pd.concat(parts, axis=1)
         ok = X.notna().all(1)
@@ -141,6 +143,7 @@ for world in ("effect", "placebo"):
                 continue
             mdl = make_pipeline(StandardScaler(), RidgeCV(alphas=np.logspace(-2, 3, 12))).fit(X[tr], y[tr])
             p[te] = mdl.predict(X[te])
+            last_fit[name] = (mdl, X[te].head(3), X.shape[1])
         preds[name] = p
     te = preds["calendar+results"].notna()
     actual = f.shop_sales[te].values
@@ -156,6 +159,16 @@ for world in ("effect", "placebo"):
                      MAE_reduction_pct=round(float((np.abs(base).mean() - np.abs(e).mean()) / np.abs(base).mean() * 100), 2),
                      reduction_95ci=[round(lo, 1), round(hi, 1)], DM_t=round(t, 2), DM_p=float(f"{pv:.3g}"))
         res["D1_shop_forecast"][k] = r
+        mdl, X_example, n_feat = last_fit[k]
+        log_forecast_run(
+            world, k,
+            params=dict(model="StandardScaler + RidgeCV", alpha_grid="logspace(-2, 3, 12)", target="log(shop_sales)",
+                        evaluation="rolling origin, monthly refit", test_start=str(test_start.date()),
+                        test_days=int(te.sum()), n_features=n_feat,
+                        final_alpha=round(float(mdl[-1].alpha_), 4)),
+            metrics=dict(MAE=r["MAE"], MAPE_pct=r["MAPE_pct"], MAE_reduction_pct=r.get("MAE_reduction_pct"),
+                         DM_p=r.get("DM_p")),
+            model=mdl, X_example=X_example)
     FC_PLOT[world] = {k: v["MAE_reduction_pct"] for k, v in res["D1_shop_forecast"].items() if isinstance(v, dict) and "MAE_reduction_pct" in v}
 
     # ---- D2. single-match tickets at sales-window open -----------------

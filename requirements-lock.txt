@@ -99,3 +99,4 @@ watchdog==7.1.1
 websockets==17.4
 wrapt==2.5.2
 xxhash==4.1.0
+mlflow==3.18.0
