@@ -1,0 +1,3117 @@
+{
+  "LDA": {
+    "nmi": 0.225,
+    "ari": 0.063,
+    "topics": {
+      "0": {
+        "name": "pricing",
+        "top_words": [
+          "today",
+          "brilliant",
+          "club",
+          "great",
+          "class",
+          "season",
+          "ticket",
+          "ironworks",
+          "lads",
+          "different"
+        ]
+      },
+      "1": {
+        "name": "transfers",
+        "top_words": [
+          "week",
+          "player",
+          "travelling",
+          "points",
+          "shirt",
+          "window",
+          "welcome",
+          "finally",
+          "ambition",
+          "signed"
+        ]
+      },
+      "2": {
+        "name": "match",
+        "top_words": [
+          "buzzin",
+          "love",
+          "ve",
+          "match",
+          "watch",
+          "deserved",
+          "fully",
+          "years",
+          "team",
+          "sick"
+        ]
+      },
+      "3": {
+        "name": "match",
+        "top_words": [
+          "bench",
+          "team",
+          "starts",
+          "news",
+          "away",
+          "lost",
+          "wait",
+          "did",
+          "coming",
+          "season"
+        ]
+      },
+      "4": {
+        "name": "match",
+        "top_words": [
+          "xi",
+          "tonight",
+          "starting",
+          "win",
+          "beat",
+          "honestly",
+          "actually",
+          "club",
+          "ran",
+          "performance"
+        ]
+      },
+      "5": {
+        "name": "other",
+        "top_words": [
+          "today",
+          "game",
+          "doubt",
+          "know",
+          "club",
+          "channel",
+          "highlights",
+          "trained",
+          "came",
+          "new"
+        ]
+      },
+      "6": {
+        "name": "match",
+        "top_words": [
+          "time",
+          "kick",
+          "win",
+          "goal",
+          "half",
+          "window",
+          "ground",
+          "ironworks",
+          "training",
+          "today"
+        ]
+      }
+    },
+    "named_topic_accuracy": 0.49
+  },
+  "BERTopic_HDBSCAN": {
+    "n_topics": 170,
+    "outlier_share": 0.18,
+    "nmi": 0.377,
+    "ari": 0.037,
+    "nmi_non_outliers": 0.422,
+    "named_topic_accuracy": 0.44,
+    "topics": {
+      "0": {
+        "name": "match",
+        "size": 1523,
+        "top_words": [
+          "starts",
+          "news",
+          "bench",
+          "team",
+          "trained",
+          "know",
+          "travelling",
+          "starting",
+          "xi",
+          "tonight"
+        ]
+      },
+      "1": {
+        "name": "match",
+        "size": 911,
+        "top_words": [
+          "win",
+          "unreal",
+          "solid",
+          "rock",
+          "defence",
+          "sheet",
+          "clean",
+          "match",
+          "bouncing",
+          "massive"
+        ]
+      },
+      "2": {
+        "name": "manager",
+        "size": 649,
+        "top_words": [
+          "doubt",
+          "manager",
+          "unveiled",
+          "conference",
+          "press",
+          "morning",
+          "clueless",
+          "lost",
+          "new",
+          "famous"
+        ]
+      },
+      "3": {
+        "name": "other",
+        "size": 432,
+        "top_words": [
+          "absolute",
+          "fight",
+          "disgrace",
+          "paid",
+          "rubbish",
+          "mistakes",
+          "watch",
+          "minutes",
+          "hid",
+          "furious"
+        ]
+      },
+      "4": {
+        "name": "pricing",
+        "size": 426,
+        "top_words": [
+          "defeat",
+          "sad",
+          "lose",
+          "thought",
+          "gutted",
+          "home",
+          "away",
+          "season",
+          "today",
+          "lsoe"
+        ]
+      },
+      "5": {
+        "name": "transfers",
+        "size": 386,
+        "top_words": [
+          "nervous",
+          "sell",
+          "lose",
+          "worried",
+          "striker",
+          "saturday",
+          "got",
+          "bad",
+          "run",
+          "won"
+        ]
+      },
+      "6": {
+        "name": "matchday",
+        "size": 354,
+        "top_words": [
+          "gates",
+          "saturday",
+          "open",
+          "kick",
+          "ironworks",
+          "game",
+          "came",
+          "sickening",
+          "ruined",
+          "var"
+        ]
+      },
+      "7": {
+        "name": "match",
+        "size": 350,
+        "top_words": [
+          "xi",
+          "tonight",
+          "starting",
+          "ring",
+          "howay",
+          "mint",
+          "nan",
+          "time",
+          "",
+          ""
+        ]
+      },
+      "8": {
+        "name": "ownership",
+        "size": 266,
+        "top_words": [
+          "owner",
+          "training",
+          "new",
+          "class",
+          "ground",
+          "oipnion",
+          "gutted",
+          "today",
+          "mint",
+          "howay"
+        ]
+      },
+      "9": {
+        "name": "other",
+        "size": 252,
+        "top_words": [
+          "won",
+          "wow",
+          "wait",
+          "actually",
+          "beat",
+          "honestly",
+          "coming",
+          "did",
+          "shocked",
+          "genuinely"
+        ]
+      },
+      "10": {
+        "name": "match",
+        "size": 239,
+        "top_words": [
+          "points",
+          "playing",
+          "trust",
+          "great",
+          "performance",
+          "ran",
+          "got",
+          "gates",
+          "travelling",
+          "love"
+        ]
+      },
+      "11": {
+        "name": "transfers",
+        "size": 238,
+        "top_words": [
+          "linking",
+          "reports",
+          "spotted",
+          "apparently",
+          "training",
+          "ground",
+          "nan",
+          "form",
+          "mint",
+          "kid"
+        ]
+      },
+      "12": {
+        "name": "pricing",
+        "size": 231,
+        "top_words": [
+          "club",
+          "today",
+          "fans",
+          "thursday",
+          "board",
+          "culb",
+          "tdoay",
+          "howay",
+          "buzzin",
+          "mint"
+        ]
+      },
+      "13": {
+        "name": "transfers",
+        "size": 224,
+        "top_words": [
+          "business",
+          "signed",
+          "player",
+          "ambition",
+          "finally",
+          "welcome",
+          "great",
+          "window",
+          "mint",
+          "howay"
+        ]
+      },
+      "14": {
+        "name": "shop",
+        "size": 222,
+        "top_words": [
+          "open",
+          "shop",
+          "shirt",
+          "away",
+          "defeat",
+          "club",
+          "time",
+          "owner",
+          "kid",
+          "training"
+        ]
+      },
+      "15": {
+        "name": "match",
+        "size": 219,
+        "top_words": [
+          "passion",
+          "plan",
+          "embarrassing",
+          "points",
+          "howay",
+          "kid",
+          "mint",
+          "ring",
+          "buzzin",
+          ""
+        ]
+      },
+      "16": {
+        "name": "transfers",
+        "size": 215,
+        "top_words": [
+          "ambition",
+          "welcome",
+          "finally",
+          "signed",
+          "window",
+          "ring",
+          "howay",
+          "kid",
+          "buzzin",
+          "mint"
+        ]
+      },
+      "17": {
+        "name": "pricing",
+        "size": 209,
+        "top_words": [
+          "fans",
+          "thursday",
+          "board",
+          "wtih",
+          "nxet",
+          "club",
+          "ring",
+          "kid",
+          "today",
+          "howay"
+        ]
+      },
+      "18": {
+        "name": "other",
+        "size": 207,
+        "top_words": [
+          "mistakes",
+          "sick",
+          "week",
+          "kid",
+          "howay",
+          "ring",
+          "gutted",
+          "",
+          "",
+          ""
+        ]
+      },
+      "19": {
+        "name": "other",
+        "size": 197,
+        "top_words": [
+          "embarrassing",
+          "taht",
+          "howay",
+          "kid",
+          "ring",
+          "gutted",
+          "buzzin",
+          "mint",
+          "",
+          ""
+        ]
+      },
+      "20": {
+        "name": "pricing",
+        "size": 196,
+        "top_words": [
+          "seen",
+          "worst",
+          "shambles",
+          "play",
+          "years",
+          "ve",
+          "loyal",
+          "pricing",
+          "fans",
+          "ticket"
+        ]
+      },
+      "21": {
+        "name": "match",
+        "size": 193,
+        "top_words": [
+          "clean",
+          "defence",
+          "sheet",
+          "rock",
+          "solid",
+          "win",
+          "gutted",
+          "",
+          "",
+          ""
+        ]
+      },
+      "22": {
+        "name": "shop",
+        "size": 187,
+        "top_words": [
+          "shirt",
+          "got",
+          "buzzin",
+          "mint",
+          "shop",
+          "new",
+          "home",
+          "club",
+          "howay",
+          "today"
+        ]
+      },
+      "23": {
+        "name": "other",
+        "size": 184,
+        "top_words": [
+          "hid",
+          "furious",
+          "minutes",
+          "shambles",
+          "worst",
+          "seen",
+          "clueless",
+          "play",
+          "passion",
+          "years"
+        ]
+      },
+      "24": {
+        "name": "pricing",
+        "size": 183,
+        "top_words": [
+          "away",
+          "season",
+          "kid",
+          "ring",
+          "gutted",
+          "sad",
+          "howay",
+          "mint",
+          "",
+          ""
+        ]
+      },
+      "25": {
+        "name": "other",
+        "size": 183,
+        "top_words": [
+          "sad",
+          "kid",
+          "howay",
+          "ring",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "26": {
+        "name": "match",
+        "size": 177,
+        "top_words": [
+          "kick",
+          "ring",
+          "howay",
+          "mint",
+          "gutted",
+          "buzzin",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "27": {
+        "name": "pricing",
+        "size": 174,
+        "top_words": [
+          "worried",
+          "owner",
+          "stand",
+          "prices",
+          "price",
+          "away",
+          "season",
+          "kick",
+          "flul",
+          "ironworks"
+        ]
+      },
+      "28": {
+        "name": "other",
+        "size": 173,
+        "top_words": [
+          "makes",
+          "officials",
+          "joke",
+          "sick",
+          "mint",
+          "kid",
+          "howay",
+          "gutted",
+          "buzzin",
+          ""
+        ]
+      },
+      "29": {
+        "name": "other",
+        "size": 170,
+        "top_words": [
+          "did",
+          "coming",
+          "won",
+          "wow",
+          "wait",
+          "actually",
+          "honestly",
+          "beat",
+          "shocked",
+          "furious"
+        ]
+      },
+      "30": {
+        "name": "transfers",
+        "size": 163,
+        "top_words": [
+          "shuts",
+          "spotted",
+          "linking",
+          "reports",
+          "thursday",
+          "apparently",
+          "training",
+          "window",
+          "ground",
+          "nan"
+        ]
+      },
+      "31": {
+        "name": "pricing",
+        "size": 155,
+        "top_words": [
+          "pricing",
+          "loyal",
+          "rise",
+          "ticket",
+          "joke",
+          "years",
+          "price",
+          "prices",
+          "fans",
+          "ve"
+        ]
+      },
+      "32": {
+        "name": "match",
+        "size": 154,
+        "top_words": [
+          "winner",
+          "different",
+          "lads",
+          "unreal",
+          "brilliant",
+          "win",
+          "class",
+          "genius",
+          "oh",
+          "travelling"
+        ]
+      },
+      "33": {
+        "name": "match",
+        "size": 148,
+        "top_words": [
+          "genuinely",
+          "believe",
+          "watched",
+          "stunned",
+          "lost",
+          "shocked",
+          "honestly",
+          "beat",
+          "actually",
+          "won"
+        ]
+      },
+      "34": {
+        "name": "transfers",
+        "size": 147,
+        "top_words": [
+          "decision",
+          "var",
+          "ruined",
+          "sickening",
+          "finally",
+          "welcome",
+          "ambition",
+          "game",
+          "window",
+          "tihs"
+        ]
+      },
+      "35": {
+        "name": "pricing",
+        "size": 146,
+        "top_words": [
+          "asked",
+          "couldn",
+          "announced",
+          "adult",
+          "shift",
+          "result",
+          "complain",
+          "prices",
+          "bad",
+          "ticket"
+        ]
+      },
+      "36": {
+        "name": "other",
+        "size": 146,
+        "top_words": [
+          "diving",
+          "disgusting",
+          "watch",
+          "officials",
+          "makes",
+          "joke",
+          "game",
+          "sick",
+          "embarrassing",
+          "gmae"
+        ]
+      },
+      "37": {
+        "name": "transfers",
+        "size": 142,
+        "top_words": [
+          "striker",
+          "window",
+          "ring",
+          "howay",
+          "kid",
+          "sell",
+          "buzzin",
+          "mint",
+          "gutted",
+          ""
+        ]
+      },
+      "38": {
+        "name": "manager",
+        "size": 137,
+        "top_words": [
+          "playing",
+          "trust",
+          "great",
+          "got",
+          "love",
+          "club",
+          "rubbish",
+          "paid",
+          "watch",
+          "tihs"
+        ]
+      },
+      "39": {
+        "name": "shop",
+        "size": 134,
+        "top_words": [
+          "shirt",
+          "howay",
+          "mint",
+          "ring",
+          "kid",
+          "gutted",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "40": {
+        "name": "match",
+        "size": 134,
+        "top_words": [
+          "nan",
+          "mint",
+          "unbelievable",
+          "throw",
+          "thought",
+          "lost",
+          "buzzin",
+          "defeat",
+          "sad",
+          "shocked"
+        ]
+      },
+      "41": {
+        "name": "pricing",
+        "size": 134,
+        "top_words": [
+          "proud",
+          "played",
+          "best",
+          "ve",
+          "season",
+          "gutted",
+          "howay",
+          "kid",
+          "",
+          ""
+        ]
+      },
+      "42": {
+        "name": "other",
+        "size": 132,
+        "top_words": [
+          "coming",
+          "did",
+          "actually",
+          "honestly",
+          "beat",
+          "came",
+          "bouncing",
+          "massive",
+          "wow",
+          "shocked"
+        ]
+      },
+      "43": {
+        "name": "match",
+        "size": 132,
+        "top_words": [
+          "defeat",
+          "ring",
+          "kid",
+          "howay",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "44": {
+        "name": "match",
+        "size": 132,
+        "top_words": [
+          "absolute",
+          "fight",
+          "disgrace",
+          "shift",
+          "kick",
+          "minutes",
+          "bad",
+          "hid",
+          "furious",
+          "ironworks"
+        ]
+      },
+      "45": {
+        "name": "transfers",
+        "size": 130,
+        "top_words": [
+          "deserved",
+          "fully",
+          "throw",
+          "striker",
+          "sold",
+          "buzzin",
+          "thought",
+          "player",
+          "shocked",
+          "best"
+        ]
+      },
+      "46": {
+        "name": "pricing",
+        "size": 129,
+        "top_words": [
+          "run",
+          "plan",
+          "board",
+          "ground",
+          "club",
+          "tihs",
+          "gutted",
+          "howay",
+          "kid",
+          "buzzin"
+        ]
+      },
+      "47": {
+        "name": "match",
+        "size": 128,
+        "top_words": [
+          "different",
+          "lads",
+          "performance",
+          "ran",
+          "unreal",
+          "brilliant",
+          "win",
+          "class",
+          "winner",
+          "solid"
+        ]
+      },
+      "48": {
+        "name": "match",
+        "size": 128,
+        "top_words": [
+          "throw",
+          "lost",
+          "clueless",
+          "thought",
+          "solid",
+          "rock",
+          "clean",
+          "sheet",
+          "defence",
+          "shocked"
+        ]
+      },
+      "49": {
+        "name": "other",
+        "size": 127,
+        "top_words": [
+          "ironworks",
+          "howay",
+          "ring",
+          "kid",
+          "gutted",
+          "buzzin",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "50": {
+        "name": "pricing",
+        "size": 127,
+        "top_words": [
+          "played",
+          "proud",
+          "best",
+          "ve",
+          "season",
+          "ring",
+          "kid",
+          "",
+          "",
+          ""
+        ]
+      },
+      "51": {
+        "name": "shop",
+        "size": 126,
+        "top_words": [
+          "open",
+          "shop",
+          "club",
+          "culb",
+          "gutted",
+          "kid",
+          "mint",
+          "buzzin",
+          "",
+          ""
+        ]
+      },
+      "52": {
+        "name": "match",
+        "size": 125,
+        "top_words": [
+          "unbelievable",
+          "lost",
+          "lsot",
+          "howay",
+          "kid",
+          "ring",
+          "gutted",
+          "",
+          "",
+          ""
+        ]
+      },
+      "53": {
+        "name": "pricing",
+        "size": 121,
+        "top_words": [
+          "fantastic",
+          "ticket",
+          "board",
+          "wait",
+          "watch",
+          "season",
+          "week",
+          "wacth",
+          "agian",
+          "kid"
+        ]
+      },
+      "54": {
+        "name": "other",
+        "size": 121,
+        "top_words": [
+          "lose",
+          "taht",
+          "howay",
+          "lsoe",
+          "ring",
+          "kid",
+          "mint",
+          "",
+          "",
+          ""
+        ]
+      },
+      "55": {
+        "name": "pricing",
+        "size": 121,
+        "top_words": [
+          "run",
+          "sell",
+          "owner",
+          "plan",
+          "board",
+          "game",
+          "ground",
+          "nan",
+          "club",
+          "oipnion"
+        ]
+      },
+      "56": {
+        "name": "transfers",
+        "size": 120,
+        "top_words": [
+          "striker",
+          "window",
+          "widnow",
+          "wtih",
+          "buzzin",
+          "kid",
+          "gutted",
+          "mint",
+          "",
+          ""
+        ]
+      },
+      "57": {
+        "name": "other",
+        "size": 119,
+        "top_words": [
+          "brilliant",
+          "ring",
+          "howay",
+          "kid",
+          "buzzin",
+          "mint",
+          "gutted",
+          "",
+          "",
+          ""
+        ]
+      },
+      "58": {
+        "name": "transfers",
+        "size": 117,
+        "top_words": [
+          "sell",
+          "owner",
+          "howay",
+          "gutted",
+          "buzzin",
+          "mint",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "59": {
+        "name": "other",
+        "size": 115,
+        "top_words": [
+          "actually",
+          "honestly",
+          "beat",
+          "shocked",
+          "won",
+          "wow",
+          "coming",
+          "did",
+          "wait",
+          "absolute"
+        ]
+      },
+      "60": {
+        "name": "other",
+        "size": 115,
+        "top_words": [
+          "kids",
+          "great",
+          "ironworks",
+          "today",
+          "kid",
+          "ring",
+          "mint",
+          "",
+          "",
+          ""
+        ]
+      },
+      "61": {
+        "name": "pricing",
+        "size": 115,
+        "top_words": [
+          "fans",
+          "club",
+          "culb",
+          "mint",
+          "ring",
+          "howay",
+          "loyal",
+          "fair",
+          "today",
+          "buzzin"
+        ]
+      },
+      "62": {
+        "name": "match",
+        "size": 114,
+        "top_words": [
+          "genuinely",
+          "believe",
+          "watched",
+          "stunned",
+          "lost",
+          "shocked",
+          "actually",
+          "honestly",
+          "beat",
+          "coming"
+        ]
+      },
+      "63": {
+        "name": "shop",
+        "size": 114,
+        "top_words": [
+          "shirt",
+          "away",
+          "gutted",
+          "ring",
+          "howay",
+          "kid",
+          "mint",
+          "buzzin",
+          "",
+          ""
+        ]
+      },
+      "64": {
+        "name": "pricing",
+        "size": 113,
+        "top_words": [
+          "tickets",
+          "match",
+          "announced",
+          "month",
+          "renewal",
+          "deadline",
+          "adult",
+          "prices",
+          "ticket",
+          "season"
+        ]
+      },
+      "65": {
+        "name": "manager",
+        "size": 112,
+        "top_words": [
+          "trust",
+          "playing",
+          "great",
+          "got",
+          "love",
+          "club",
+          "culb",
+          "tihs",
+          "mint",
+          "today"
+        ]
+      },
+      "66": {
+        "name": "manager",
+        "size": 112,
+        "top_words": [
+          "zero",
+          "penny",
+          "worth",
+          "shots",
+          "stuff",
+          "wonderful",
+          "target",
+          "famous",
+          "tactics",
+          "superb"
+        ]
+      },
+      "67": {
+        "name": "shop",
+        "size": 111,
+        "top_words": [
+          "mint",
+          "shop",
+          "club",
+          "howay",
+          "ring",
+          "kid",
+          "buzzin",
+          "got",
+          "shirt",
+          ""
+        ]
+      },
+      "68": {
+        "name": "other",
+        "size": 111,
+        "top_words": [
+          "north",
+          "stand",
+          "disgusting",
+          "ring",
+          "howay",
+          "mint",
+          "buzzin",
+          "",
+          "",
+          ""
+        ]
+      },
+      "69": {
+        "name": "other",
+        "size": 110,
+        "top_words": [
+          "home",
+          "kid",
+          "lnog",
+          "mint",
+          "howay",
+          "buzzin",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "70": {
+        "name": "match",
+        "size": 110,
+        "top_words": [
+          "goal",
+          "gaol",
+          "howay",
+          "mint",
+          "buzzin",
+          "ring",
+          "kid",
+          "gutted",
+          "",
+          ""
+        ]
+      },
+      "71": {
+        "name": "transfers",
+        "size": 109,
+        "top_words": [
+          "shuts",
+          "thursday",
+          "business",
+          "player",
+          "window",
+          "great",
+          "howay",
+          "kid",
+          "mint",
+          "ambition"
+        ]
+      },
+      "72": {
+        "name": "other",
+        "size": 109,
+        "top_words": [
+          "home",
+          "game",
+          "agian",
+          "mint",
+          "kid",
+          "ring",
+          "gutted",
+          "buzzin",
+          "",
+          ""
+        ]
+      },
+      "73": {
+        "name": "other",
+        "size": 108,
+        "top_words": [
+          "actually",
+          "honestly",
+          "beat",
+          "shocked",
+          "coming",
+          "did",
+          "stunned",
+          "watched",
+          "believe",
+          "genuinely"
+        ]
+      },
+      "74": {
+        "name": "other",
+        "size": 107,
+        "top_words": [
+          "gutted",
+          "mint",
+          "howay",
+          "kid",
+          "buzzin",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "75": {
+        "name": "match",
+        "size": 106,
+        "top_words": [
+          "half",
+          "goal",
+          "time",
+          "bouncing",
+          "massive",
+          "end",
+          "win",
+          "away",
+          "gaol",
+          "tmie"
+        ]
+      },
+      "76": {
+        "name": "pricing",
+        "size": 106,
+        "top_words": [
+          "renewal",
+          "month",
+          "deadline",
+          "apparently",
+          "end",
+          "ring",
+          "gutted",
+          "kid",
+          "mint",
+          "buzzin"
+        ]
+      },
+      "77": {
+        "name": "transfers",
+        "size": 105,
+        "top_words": [
+          "business",
+          "signed",
+          "player",
+          "great",
+          "ring",
+          "mint",
+          "buzzin",
+          "howay",
+          "ambition",
+          "finally"
+        ]
+      },
+      "78": {
+        "name": "match",
+        "size": 102,
+        "top_words": [
+          "highlights",
+          "channel",
+          "time",
+          "kick",
+          "ironworks",
+          "game",
+          "club",
+          "flul",
+          "half",
+          "form"
+        ]
+      },
+      "79": {
+        "name": "pricing",
+        "size": 102,
+        "top_words": [
+          "worried",
+          "travelling",
+          "board",
+          "did",
+          "week",
+          "coming",
+          "shambles",
+          "worst",
+          "seen",
+          "trust"
+        ]
+      },
+      "80": {
+        "name": "match",
+        "size": 102,
+        "top_words": [
+          "lads",
+          "different",
+          "unreal",
+          "win",
+          "brilliant",
+          "class",
+          "massive",
+          "bouncing",
+          "performance",
+          "ran"
+        ]
+      },
+      "81": {
+        "name": "match",
+        "size": 102,
+        "top_words": [
+          "stand",
+          "half",
+          "kick",
+          "gutted",
+          "howay",
+          "mint",
+          "ring",
+          "kid",
+          "buzzin",
+          ""
+        ]
+      },
+      "82": {
+        "name": "other",
+        "size": 102,
+        "top_words": [
+          "complain",
+          "result",
+          "taht",
+          "kid",
+          "howay",
+          "wtih",
+          "close",
+          "good",
+          "ring",
+          ""
+        ]
+      },
+      "83": {
+        "name": "other",
+        "size": 101,
+        "top_words": [
+          "came",
+          "doubt",
+          "form",
+          "gutted",
+          "howay",
+          "kid",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "84": {
+        "name": "pricing",
+        "size": 101,
+        "top_words": [
+          "pricing",
+          "years",
+          "ve",
+          "loyal",
+          "fans",
+          "ticket",
+          "mint",
+          "rise",
+          "ring",
+          "buzzin"
+        ]
+      },
+      "85": {
+        "name": "match",
+        "size": 100,
+        "top_words": [
+          "gates",
+          "open",
+          "half",
+          "goal",
+          "time",
+          "game",
+          "diving",
+          "disgusting",
+          "mint",
+          "wacth"
+        ]
+      },
+      "86": {
+        "name": "other",
+        "size": 100,
+        "top_words": [
+          "north",
+          "stand",
+          "disgusting",
+          "ironworks",
+          "actually",
+          "honestly",
+          "beat",
+          "shocked",
+          "today",
+          "mint"
+        ]
+      },
+      "87": {
+        "name": "pricing",
+        "size": 100,
+        "top_words": [
+          "rubbish",
+          "loyal",
+          "paid",
+          "winner",
+          "worried",
+          "fair",
+          "watch",
+          "gates",
+          "fans",
+          "open"
+        ]
+      },
+      "88": {
+        "name": "other",
+        "size": 99,
+        "top_words": [
+          "saturday",
+          "ironworks",
+          "mint",
+          "howay",
+          "kid",
+          "gutted",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "89": {
+        "name": "shop",
+        "size": 99,
+        "top_words": [
+          "shirt",
+          "new",
+          "home",
+          "howay",
+          "gutted",
+          "ring",
+          "kid",
+          "buzzin",
+          "",
+          ""
+        ]
+      },
+      "90": {
+        "name": "other",
+        "size": 96,
+        "top_words": [
+          "north",
+          "kids",
+          "best",
+          "sickening",
+          "decision",
+          "ruined",
+          "var",
+          "class",
+          "ground",
+          "great"
+        ]
+      },
+      "91": {
+        "name": "other",
+        "size": 96,
+        "top_words": [
+          "north",
+          "best",
+          "ground",
+          "howay",
+          "mint",
+          "ring",
+          "kid",
+          "gutted",
+          "",
+          ""
+        ]
+      },
+      "92": {
+        "name": "manager",
+        "size": 96,
+        "top_words": [
+          "manager",
+          "morning",
+          "unveiled",
+          "new",
+          "conference",
+          "press",
+          "performance",
+          "ran",
+          "ring",
+          "tihs"
+        ]
+      },
+      "93": {
+        "name": "transfers",
+        "size": 95,
+        "top_words": [
+          "ambition",
+          "finally",
+          "welcome",
+          "business",
+          "signed",
+          "player",
+          "great",
+          "window",
+          "widnow",
+          "tdoay"
+        ]
+      },
+      "94": {
+        "name": "transfers",
+        "size": 94,
+        "top_words": [
+          "var",
+          "ruined",
+          "sickening",
+          "decision",
+          "shuts",
+          "thursday",
+          "window",
+          "game",
+          "gutted",
+          ""
+        ]
+      },
+      "95": {
+        "name": "other",
+        "size": 93,
+        "top_words": [
+          "coming",
+          "did",
+          "actually",
+          "honestly",
+          "beat",
+          "shocked",
+          "won",
+          "wow",
+          "wait",
+          "came"
+        ]
+      },
+      "96": {
+        "name": "pricing",
+        "size": 92,
+        "top_words": [
+          "target",
+          "clueless",
+          "lost",
+          "rise",
+          "great",
+          "price",
+          "love",
+          "best",
+          "ve",
+          "lsot"
+        ]
+      },
+      "97": {
+        "name": "other",
+        "size": 92,
+        "top_words": [
+          "deserved",
+          "fully",
+          "buzzin",
+          "kid",
+          "howay",
+          "ring",
+          "gutted",
+          "",
+          "",
+          ""
+        ]
+      },
+      "98": {
+        "name": "shop",
+        "size": 92,
+        "top_words": [
+          "winner",
+          "new",
+          "shirt",
+          "home",
+          "gutted",
+          "kid",
+          "howay",
+          "mint",
+          "",
+          ""
+        ]
+      },
+      "99": {
+        "name": "other",
+        "size": 90,
+        "top_words": [
+          "brilliant",
+          "north",
+          "kids",
+          "close",
+          "class",
+          "best",
+          "good",
+          "great",
+          "ground",
+          "ironworks"
+        ]
+      },
+      "100": {
+        "name": "other",
+        "size": 89,
+        "top_words": [
+          "class",
+          "today",
+          "tdoay",
+          "mint",
+          "ring",
+          "howay",
+          "buzzin",
+          "",
+          "",
+          ""
+        ]
+      },
+      "101": {
+        "name": "pricing",
+        "size": 89,
+        "top_words": [
+          "games",
+          "ticket",
+          "sad",
+          "kid",
+          "tickets",
+          "time",
+          "season",
+          "loyal",
+          "pricing",
+          "match"
+        ]
+      },
+      "102": {
+        "name": "manager",
+        "size": 88,
+        "top_words": [
+          "clueless",
+          "agian",
+          "kid",
+          "trust",
+          "buzzin",
+          "howay",
+          "gutted",
+          "",
+          "",
+          ""
+        ]
+      },
+      "103": {
+        "name": "match",
+        "size": 87,
+        "top_words": [
+          "defeat",
+          "brilliant",
+          "love",
+          "unreal",
+          "win",
+          "fantastic",
+          "massive",
+          "bouncing",
+          "end",
+          "away"
+        ]
+      },
+      "104": {
+        "name": "match",
+        "size": 87,
+        "top_words": [
+          "home",
+          "stand",
+          "goal",
+          "half",
+          "kick",
+          "game",
+          "today",
+          "ring",
+          "howay",
+          "buzzin"
+        ]
+      },
+      "105": {
+        "name": "pricing",
+        "size": 87,
+        "top_words": [
+          "games",
+          "price",
+          "know",
+          "howay",
+          "gutted",
+          "buzzin",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "106": {
+        "name": "other",
+        "size": 86,
+        "top_words": [
+          "coming",
+          "did",
+          "stunned",
+          "came",
+          "honestly",
+          "beat",
+          "actually",
+          "shocked",
+          "won",
+          "wow"
+        ]
+      },
+      "107": {
+        "name": "other",
+        "size": 85,
+        "top_words": [
+          "thought",
+          "gutted",
+          "today",
+          "tdoay",
+          "howay",
+          "ring",
+          "buzzin",
+          "",
+          "",
+          ""
+        ]
+      },
+      "108": {
+        "name": "shop",
+        "size": 85,
+        "top_words": [
+          "sold",
+          "kids",
+          "shop",
+          "shirt",
+          "club",
+          "today",
+          "gutted",
+          "mint",
+          "howay",
+          ""
+        ]
+      },
+      "109": {
+        "name": "pricing",
+        "size": 85,
+        "top_words": [
+          "stand",
+          "price",
+          "highlights",
+          "channel",
+          "game",
+          "club",
+          "kid",
+          "howay",
+          "time",
+          "mint"
+        ]
+      },
+      "110": {
+        "name": "match",
+        "size": 84,
+        "top_words": [
+          "kick",
+          "ironworks",
+          "travelling",
+          "highlights",
+          "channel",
+          "week",
+          "kid",
+          "gmae",
+          "time",
+          "game"
+        ]
+      },
+      "111": {
+        "name": "match",
+        "size": 83,
+        "top_words": [
+          "shift",
+          "bad",
+          "complain",
+          "couldn",
+          "asked",
+          "result",
+          "goal",
+          "half",
+          "time",
+          "today"
+        ]
+      },
+      "112": {
+        "name": "match",
+        "size": 82,
+        "top_words": [
+          "unreal",
+          "winner",
+          "win",
+          "different",
+          "lads",
+          "oh",
+          "genius",
+          "performance",
+          "ran",
+          "brilliant"
+        ]
+      },
+      "113": {
+        "name": "manager",
+        "size": 81,
+        "top_words": [
+          "trust",
+          "winner",
+          "howay",
+          "gutted",
+          "kid",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "114": {
+        "name": "match",
+        "size": 80,
+        "top_words": [
+          "furious",
+          "minutes",
+          "trained",
+          "hid",
+          "performance",
+          "ran",
+          "know",
+          "today",
+          "kid",
+          "passion"
+        ]
+      },
+      "115": {
+        "name": "pricing",
+        "size": 80,
+        "top_words": [
+          "clueless",
+          "worried",
+          "board",
+          "agian",
+          "season",
+          "mistakes",
+          "shambles",
+          "worst",
+          "seen",
+          "sick"
+        ]
+      },
+      "116": {
+        "name": "other",
+        "size": 79,
+        "top_words": [
+          "thought",
+          "gutted",
+          "today",
+          "close",
+          "good",
+          "toady",
+          "kid",
+          "buzzin",
+          "",
+          ""
+        ]
+      },
+      "117": {
+        "name": "other",
+        "size": 79,
+        "top_words": [
+          "sold",
+          "player",
+          "best",
+          "kid",
+          "howay",
+          "buzzin",
+          "mint",
+          "",
+          "",
+          ""
+        ]
+      },
+      "118": {
+        "name": "manager",
+        "size": 79,
+        "top_words": [
+          "manager",
+          "unveiled",
+          "morning",
+          "new",
+          "conference",
+          "press",
+          "tihs",
+          "kid",
+          "mint",
+          "buzzin"
+        ]
+      },
+      "119": {
+        "name": "other",
+        "size": 78,
+        "top_words": [
+          "decision",
+          "var",
+          "ruined",
+          "sickening",
+          "makes",
+          "officials",
+          "diving",
+          "joke",
+          "disgusting",
+          "sick"
+        ]
+      },
+      "120": {
+        "name": "other",
+        "size": 77,
+        "top_words": [
+          "bad",
+          "run",
+          "clueless",
+          "match",
+          "ring",
+          "mint",
+          "howay",
+          "buzzin",
+          "kid",
+          ""
+        ]
+      },
+      "121": {
+        "name": "other",
+        "size": 77,
+        "top_words": [
+          "home",
+          "diving",
+          "disgusting",
+          "taht",
+          "watch",
+          "wacth",
+          "howay",
+          "form",
+          "game",
+          "buzzin"
+        ]
+      },
+      "122": {
+        "name": "transfers",
+        "size": 76,
+        "top_words": [
+          "spotted",
+          "apparently",
+          "training",
+          "won",
+          "wow",
+          "wait",
+          "ground",
+          "linking",
+          "reports",
+          "buzzin"
+        ]
+      },
+      "123": {
+        "name": "other",
+        "size": 76,
+        "top_words": [
+          "clueless",
+          "shambles",
+          "rubbish",
+          "paid",
+          "worst",
+          "passion",
+          "seen",
+          "fight",
+          "disgrace",
+          "absolute"
+        ]
+      },
+      "124": {
+        "name": "other",
+        "size": 75,
+        "top_words": [
+          "came",
+          "doubt",
+          "ring",
+          "gutted",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "125": {
+        "name": "pricing",
+        "size": 74,
+        "top_words": [
+          "good",
+          "tickets",
+          "price",
+          "board",
+          "season",
+          "fair",
+          "play",
+          "prices",
+          "kids",
+          "oipnion"
+        ]
+      },
+      "126": {
+        "name": "pricing",
+        "size": 73,
+        "top_words": [
+          "announced",
+          "adult",
+          "prices",
+          "ticket",
+          "season",
+          "nxet",
+          "howay",
+          "ring",
+          "kid",
+          "mint"
+        ]
+      },
+      "127": {
+        "name": "match",
+        "size": 73,
+        "top_words": [
+          "time",
+          "nan",
+          "half",
+          "goal",
+          "tmie",
+          "gaol",
+          "flul",
+          "mint",
+          "kid",
+          "gutted"
+        ]
+      },
+      "128": {
+        "name": "other",
+        "size": 73,
+        "top_words": [
+          "honestly",
+          "beat",
+          "actually",
+          "coming",
+          "did",
+          "shocked",
+          "won",
+          "wow",
+          "came",
+          "wait"
+        ]
+      },
+      "129": {
+        "name": "pricing",
+        "size": 72,
+        "top_words": [
+          "game",
+          "mint",
+          "ring",
+          "run",
+          "buzzin",
+          "plan",
+          "board",
+          "ground",
+          "club",
+          ""
+        ]
+      },
+      "130": {
+        "name": "other",
+        "size": 72,
+        "top_words": [
+          "playing",
+          "got",
+          "love",
+          "kid",
+          "howay",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "131": {
+        "name": "match",
+        "size": 72,
+        "top_words": [
+          "highlights",
+          "channel",
+          "travelling",
+          "game",
+          "club",
+          "week",
+          "kick",
+          "ironworks",
+          "time",
+          "flul"
+        ]
+      },
+      "132": {
+        "name": "pricing",
+        "size": 72,
+        "top_words": [
+          "fair",
+          "play",
+          "prices",
+          "kids",
+          "club",
+          "ring",
+          "culb",
+          "gutted",
+          "kid",
+          "mint"
+        ]
+      },
+      "133": {
+        "name": "match",
+        "size": 72,
+        "top_words": [
+          "travelling",
+          "trained",
+          "week",
+          "know",
+          "nxet",
+          "todya",
+          "today",
+          "kick",
+          "ironworks",
+          "howay"
+        ]
+      },
+      "134": {
+        "name": "pricing",
+        "size": 71,
+        "top_words": [
+          "sickening",
+          "ruined",
+          "var",
+          "decision",
+          "embarrassing",
+          "loyal",
+          "diving",
+          "officials",
+          "makes",
+          "fair"
+        ]
+      },
+      "135": {
+        "name": "shop",
+        "size": 71,
+        "top_words": [
+          "owner",
+          "away",
+          "kid",
+          "gutted",
+          "mint",
+          "buzzin",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "136": {
+        "name": "matchday",
+        "size": 71,
+        "top_words": [
+          "close",
+          "good",
+          "kick",
+          "gates",
+          "ironworks",
+          "open",
+          "game",
+          "highlights",
+          "channel",
+          "ring"
+        ]
+      },
+      "137": {
+        "name": "manager",
+        "size": 71,
+        "top_words": [
+          "playing",
+          "got",
+          "trust",
+          "diving",
+          "great",
+          "love",
+          "disgusting",
+          "watch",
+          "club",
+          "pots"
+        ]
+      },
+      "138": {
+        "name": "other",
+        "size": 70,
+        "top_words": [
+          "actually",
+          "honestly",
+          "beat",
+          "wow",
+          "won",
+          "wait",
+          "shocked",
+          "coming",
+          "did",
+          "came"
+        ]
+      },
+      "139": {
+        "name": "match",
+        "size": 70,
+        "top_words": [
+          "unreal",
+          "lads",
+          "different",
+          "brilliant",
+          "class",
+          "win",
+          "today",
+          "played",
+          "proud",
+          "points"
+        ]
+      },
+      "140": {
+        "name": "pricing",
+        "size": 70,
+        "top_words": [
+          "prices",
+          "buzzin",
+          "howay",
+          "mint",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "141": {
+        "name": "other",
+        "size": 70,
+        "top_words": [
+          "sold",
+          "player",
+          "best",
+          "wtih",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "142": {
+        "name": "other",
+        "size": 69,
+        "top_words": [
+          "came",
+          "doubt",
+          "buzzin",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "143": {
+        "name": "match",
+        "size": 69,
+        "top_words": [
+          "half",
+          "points",
+          "goal",
+          "time",
+          "gaol",
+          "wtih",
+          "kid",
+          "mint",
+          "kick",
+          "ironworks"
+        ]
+      },
+      "144": {
+        "name": "manager",
+        "size": 69,
+        "top_words": [
+          "trust",
+          "howay",
+          "ring",
+          "kid",
+          "gutted",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "145": {
+        "name": "other",
+        "size": 69,
+        "top_words": [
+          "coming",
+          "did",
+          "shocked",
+          "believe",
+          "genuinely",
+          "watched",
+          "stunned",
+          "actually",
+          "honestly",
+          "beat"
+        ]
+      },
+      "146": {
+        "name": "other",
+        "size": 68,
+        "top_words": [
+          "lose",
+          "lsoe",
+          "kid",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "147": {
+        "name": "other",
+        "size": 68,
+        "top_words": [
+          "saturday",
+          "ironworks",
+          "buzzin",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "148": {
+        "name": "shop",
+        "size": 68,
+        "top_words": [
+          "trained",
+          "know",
+          "bouncing",
+          "massive",
+          "different",
+          "lads",
+          "end",
+          "brilliant",
+          "class",
+          "away"
+        ]
+      },
+      "149": {
+        "name": "match",
+        "size": 68,
+        "top_words": [
+          "throw",
+          "thought",
+          "shocked",
+          "time",
+          "half",
+          "goal",
+          "away",
+          "howay",
+          "tmie",
+          "taht"
+        ]
+      },
+      "150": {
+        "name": "other",
+        "size": 67,
+        "top_words": [
+          "came",
+          "doubt",
+          "kid",
+          "buzzin",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "151": {
+        "name": "other",
+        "size": 67,
+        "top_words": [
+          "playing",
+          "got",
+          "love",
+          "howay",
+          "kid",
+          "ring",
+          "mint",
+          "",
+          "",
+          ""
+        ]
+      },
+      "152": {
+        "name": "other",
+        "size": 66,
+        "top_words": [
+          "coming",
+          "did",
+          "actually",
+          "beat",
+          "honestly",
+          "shocked",
+          "won",
+          "wow",
+          "came",
+          "wait"
+        ]
+      },
+      "153": {
+        "name": "transfers",
+        "size": 66,
+        "top_words": [
+          "shuts",
+          "linking",
+          "reports",
+          "spotted",
+          "thursday",
+          "apparently",
+          "training",
+          "window",
+          "ground",
+          "today"
+        ]
+      },
+      "154": {
+        "name": "match",
+        "size": 66,
+        "top_words": [
+          "lost",
+          "clueless",
+          "winner",
+          "actually",
+          "honestly",
+          "beat",
+          "shocked",
+          "mdae",
+          "mint",
+          "fans"
+        ]
+      },
+      "155": {
+        "name": "other",
+        "size": 66,
+        "top_words": [
+          "mint",
+          "ring",
+          "howay",
+          "gutted",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "156": {
+        "name": "manager",
+        "size": 65,
+        "top_words": [
+          "conference",
+          "press",
+          "ring",
+          "kid",
+          "mint",
+          "buzzin",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "157": {
+        "name": "shop",
+        "size": 65,
+        "top_words": [
+          "sold",
+          "kids",
+          "shop",
+          "club",
+          "culb",
+          "agian",
+          "gutted",
+          "buzzin",
+          "mint",
+          ""
+        ]
+      },
+      "158": {
+        "name": "manager",
+        "size": 65,
+        "top_words": [
+          "press",
+          "conference",
+          "buzzin",
+          "ring",
+          "gutted",
+          "howay",
+          "mint",
+          "",
+          "",
+          ""
+        ]
+      },
+      "159": {
+        "name": "other",
+        "size": 65,
+        "top_words": [
+          "deserved",
+          "fully",
+          "buzzin",
+          "ring",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "160": {
+        "name": "pricing",
+        "size": 65,
+        "top_words": [
+          "rise",
+          "price",
+          "ground",
+          "kid",
+          "gutted",
+          "howay",
+          "mint",
+          "buzzin",
+          "",
+          ""
+        ]
+      },
+      "161": {
+        "name": "match",
+        "size": 64,
+        "top_words": [
+          "channel",
+          "highlights",
+          "game",
+          "kick",
+          "club",
+          "ironworks",
+          "culb",
+          "time",
+          "starting",
+          "tonight"
+        ]
+      },
+      "162": {
+        "name": "other",
+        "size": 63,
+        "top_words": [
+          "minutes",
+          "hid",
+          "furious",
+          "disgrace",
+          "absolute",
+          "fight",
+          "shambles",
+          "worst",
+          "seen",
+          "passion"
+        ]
+      },
+      "163": {
+        "name": "match",
+        "size": 62,
+        "top_words": [
+          "genuinely",
+          "believe",
+          "watched",
+          "stunned",
+          "lost",
+          "throw",
+          "unbelievable",
+          "shocked",
+          "thought",
+          "won"
+        ]
+      },
+      "164": {
+        "name": "transfers",
+        "size": 62,
+        "top_words": [
+          "welcome",
+          "ambition",
+          "finally",
+          "window",
+          "widnow",
+          "signed",
+          "ring",
+          "gutted",
+          "howay",
+          "kid"
+        ]
+      },
+      "165": {
+        "name": "pricing",
+        "size": 62,
+        "top_words": [
+          "worried",
+          "prices",
+          "season",
+          "buzzin",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "166": {
+        "name": "pricing",
+        "size": 61,
+        "top_words": [
+          "games",
+          "deadline",
+          "month",
+          "renewal",
+          "announced",
+          "price",
+          "tickets",
+          "adult",
+          "know",
+          "prices"
+        ]
+      },
+      "167": {
+        "name": "shop",
+        "size": 60,
+        "top_words": [
+          "sold",
+          "kids",
+          "shop",
+          "club",
+          "ring",
+          "gutted",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "168": {
+        "name": "transfers",
+        "size": 60,
+        "top_words": [
+          "shuts",
+          "thursday",
+          "window",
+          "ring",
+          "mint",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "169": {
+        "name": "manager",
+        "size": 60,
+        "top_words": [
+          "unveiled",
+          "morning",
+          "manager",
+          "new",
+          "travelling",
+          "week",
+          "tihs",
+          "highlights",
+          "channel",
+          "gutted"
+        ]
+      }
+    }
+  },
+  "BERTopic_KMeans7": {
+    "n_topics": 7,
+    "outlier_share": 0.0,
+    "nmi": 0.162,
+    "ari": 0.098,
+    "nmi_non_outliers": 0.162,
+    "named_topic_accuracy": 0.393,
+    "topics": {
+      "0": {
+        "name": "match",
+        "size": 5411,
+        "top_words": [
+          "win",
+          "love",
+          "away",
+          "unreal",
+          "today",
+          "match",
+          "end",
+          "brilliant",
+          "lads",
+          "different"
+        ]
+      },
+      "1": {
+        "name": "pricing",
+        "size": 5240,
+        "top_words": [
+          "watch",
+          "clueless",
+          "doubt",
+          "game",
+          "season",
+          "board",
+          "today",
+          "sick",
+          "plan",
+          "conference"
+        ]
+      },
+      "2": {
+        "name": "match",
+        "size": 5200,
+        "top_words": [
+          "bench",
+          "starts",
+          "news",
+          "time",
+          "today",
+          "team",
+          "channel",
+          "highlights",
+          "travelling",
+          "club"
+        ]
+      },
+      "3": {
+        "name": "pricing",
+        "size": 3738,
+        "top_words": [
+          "apparently",
+          "sad",
+          "season",
+          "ground",
+          "gutted",
+          "played",
+          "proud",
+          "window",
+          "ve",
+          "thought"
+        ]
+      },
+      "4": {
+        "name": "pricing",
+        "size": 2926,
+        "top_words": [
+          "club",
+          "open",
+          "fans",
+          "board",
+          "today",
+          "gates",
+          "game",
+          "great",
+          "ironworks",
+          "saturday"
+        ]
+      },
+      "5": {
+        "name": "pricing",
+        "size": 2682,
+        "top_words": [
+          "window",
+          "great",
+          "ground",
+          "new",
+          "class",
+          "ironworks",
+          "saturday",
+          "home",
+          "plan",
+          "prices"
+        ]
+      },
+      "6": {
+        "name": "match",
+        "size": 2607,
+        "top_words": [
+          "points",
+          "passion",
+          "mistakes",
+          "disgusting",
+          "plan",
+          "ticket",
+          "embarrassing",
+          "sick",
+          "week",
+          "goal"
+        ]
+      }
+    }
+  },
+  "ZeroShot_themes": {
+    "nmi": 0.389,
+    "ari": 0.458,
+    "named_topic_accuracy": 0.683,
+    "per_theme_recall": {
+      "match": 0.793,
+      "pricing": 0.872,
+      "manager": 0.258,
+      "transfers": 0.368,
+      "matchday": 0.544,
+      "shop": 0.898,
+      "ownership": 0.569
+    }
+  },
+  "real_fifa_bertopic": {
+    "n_docs": 8000,
+    "n_topics": 45,
+    "outlier_share": 0.228,
+    "top_topics": [
+      {
+        "size": 803,
+        "words": [
+          "qatar",
+          "qatar2022",
+          "qatarworldcup2022",
+          "worldcup2022 qatar",
+          "worldcup2022",
+          "qatar worldcup2022",
+          "world",
+          "worldcup"
+        ]
+      },
+      {
+        "size": 463,
+        "words": [
+          "ecuador",
+          "qatar ecuador",
+          "worldcup2022 ecuador",
+          "qatar",
+          "ecuador worldcup2022",
+          "ecuadorvsqatar",
+          "match",
+          "ecuador qatar"
+        ]
+      },
+      {
+        "size": 413,
+        "words": [
+          "offside",
+          "goal",
+          "var",
+          "worldcup2022",
+          "corruption",
+          "qatecu",
+          "corrupt",
+          "rule"
+        ]
+      },
+      {
+        "size": 264,
+        "words": [
+          "rights",
+          "human",
+          "human rights",
+          "migrant",
+          "qatar",
+          "workers",
+          "hypocrisy",
+          "migrant workers"
+        ]
+      },
+      {
+        "size": 256,
+        "words": [
+          "worldcup2022",
+          "worldcup2022 worldcup2022",
+          "just",
+          "fuck",
+          "oh",
+          "happened",
+          "happening",
+          "fuck worldcup2022"
+        ]
+      },
+      {
+        "size": 240,
+        "words": [
+          "jungkook",
+          "jungkookatfifaworldcup",
+          "dreamersbyjungkook",
+          "bts",
+          "proud",
+          "dreamers2022",
+          "jk",
+          "performance"
+        ]
+      },
+      {
+        "size": 207,
+        "words": [
+          "day",
+          "happy",
+          "excited",
+          "today",
+          "cup day",
+          "sunday",
+          "worldcup2022 happy",
+          "excited worldcup2022"
+        ]
+      },
+      {
+        "size": 183,
+        "words": [
+          "flag",
+          "flags",
+          "fans",
+          "al",
+          "start worldcup2022",
+          "start",
+          "arab",
+          "bayt stadium"
+        ]
+      },
+      {
+        "size": 178,
+        "words": [
+          "valencia",
+          "enner",
+          "enner valencia",
+          "goal",
+          "ecuador",
+          "header",
+          "scored",
+          "goals"
+        ]
+      },
+      {
+        "size": 154,
+        "words": [
+          "song",
+          "anthem",
+          "music",
+          "national",
+          "worldcup2022",
+          "fifaworldcup",
+          "qatarworldcup2022",
+          "world"
+        ]
+      }
+    ]
+  }
+}

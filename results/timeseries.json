@@ -1,0 +1,334 @@
+{
+  "effect": {
+    "A_ccf": {
+      "raw": {
+        "1": 0.156,
+        "3": 0.087,
+        "7": 0.041,
+        "14": 0.013
+      },
+      "residualised": {
+        "1": 0.271,
+        "3": 0.2,
+        "7": 0.054,
+        "14": -0.028
+      }
+    },
+    "B_granger": {
+      "sent_mean_ewm7": {
+        "no_results_control": {
+          "F": 39.25,
+          "p": 3.79e-49,
+          "r2_restricted": 0.867,
+          "r2_full": 0.895,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 21.22,
+          "p": 7.25e-27,
+          "r2_restricted": 0.925,
+          "r2_full": 0.934,
+          "n": 1089
+        }
+      },
+      "vader_mean_ewm7": {
+        "no_results_control": {
+          "F": 34.35,
+          "p": 2.75e-43,
+          "r2_restricted": 0.867,
+          "r2_full": 0.892,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 18.32,
+          "p": 4.21e-23,
+          "r2_restricted": 0.925,
+          "r2_full": 0.933,
+          "n": 1089
+        }
+      },
+      "oracle_sent_mean_ewm7": {
+        "no_results_control": {
+          "F": 48.42,
+          "p": 8.98e-60,
+          "r2_restricted": 0.867,
+          "r2_full": 0.9,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 23.0,
+          "p": 3.77e-29,
+          "r2_restricted": 0.925,
+          "r2_full": 0.935,
+          "n": 1089
+        }
+      },
+      "pricing_neg_ewm7": {
+        "no_results_control": {
+          "F": 2.89,
+          "p": 0.00543,
+          "r2_restricted": 0.867,
+          "r2_full": 0.87,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 1.93,
+          "p": 0.0618,
+          "r2_restricted": 0.925,
+          "r2_full": 0.926,
+          "n": 1089
+        }
+      }
+    },
+    "C_local_projection_joy_h1": [
+      0.0169,
+      0.0005,
+      0.0334
+    ],
+    "D1_shop_forecast": {
+      "test_days": 730,
+      "calendar+results": {
+        "MAE": 867.3,
+        "MAPE_pct": 11.36
+      },
+      "+ sentiment": {
+        "MAE": 787.2,
+        "MAPE_pct": 10.63,
+        "MAE_reduction": 80.1,
+        "MAE_reduction_pct": 9.24,
+        "reduction_95ci": [
+          48.6,
+          115.4
+        ],
+        "DM_t": 4.61,
+        "DM_p": 4.06e-06
+      },
+      "+ VADER sentiment": {
+        "MAE": 796.3,
+        "MAPE_pct": 10.79,
+        "MAE_reduction": 71.1,
+        "MAE_reduction_pct": 8.19,
+        "reduction_95ci": [
+          28.4,
+          103.4
+        ],
+        "DM_t": 3.51,
+        "DM_p": 0.000442
+      },
+      "+ hidden mood (ceiling)": {
+        "MAE": 722.7,
+        "MAPE_pct": 9.88,
+        "MAE_reduction": 144.7,
+        "MAE_reduction_pct": 16.68,
+        "reduction_95ci": [
+          87.3,
+          183.1
+        ],
+        "DM_t": 5.09,
+        "DM_p": 3.64e-07
+      }
+    },
+    "D2_ticket_forecast": {
+      "test_matches": 46,
+      "fixture+form": {
+        "MAE": 1528.0
+      },
+      "+ sentiment at open": {
+        "MAE": 1531.0,
+        "MAE_reduction": -2.0,
+        "reduction_95ci": [
+          -60.0,
+          59.0
+        ]
+      },
+      "+ hidden mood (ceiling)": {
+        "MAE": 1523.0,
+        "MAE_reduction": 6.0,
+        "reduction_95ci": [
+          -50.0,
+          64.0
+        ]
+      }
+    },
+    "D2_explanatory_ols": {
+      "sent_mean_window": {
+        "coef": 5464.0,
+        "p": 1.72e-19
+      },
+      "pricing_neg_window": {
+        "coef": -930.6,
+        "p": 0.756
+      },
+      "form_at_open": {
+        "coef": 44.6,
+        "p": 0.364
+      }
+    }
+  },
+  "placebo": {
+    "A_ccf": {
+      "raw": {
+        "1": -0.004,
+        "3": -0.045,
+        "7": -0.041,
+        "14": -0.017
+      },
+      "residualised": {
+        "1": -0.007,
+        "3": -0.013,
+        "7": -0.059,
+        "14": -0.029
+      }
+    },
+    "B_granger": {
+      "sent_mean_ewm7": {
+        "no_results_control": {
+          "F": 13.17,
+          "p": 2.45e-16,
+          "r2_restricted": 0.894,
+          "r2_full": 0.902,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 1.24,
+          "p": 0.28,
+          "r2_restricted": 0.934,
+          "r2_full": 0.935,
+          "n": 1089
+        }
+      },
+      "vader_mean_ewm7": {
+        "no_results_control": {
+          "F": 12.36,
+          "p": 2.87e-15,
+          "r2_restricted": 0.894,
+          "r2_full": 0.902,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 0.9,
+          "p": 0.506,
+          "r2_restricted": 0.934,
+          "r2_full": 0.935,
+          "n": 1089
+        }
+      },
+      "oracle_sent_mean_ewm7": {
+        "no_results_control": {
+          "F": 16.52,
+          "p": 9.3e-21,
+          "r2_restricted": 0.894,
+          "r2_full": 0.904,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 1.35,
+          "p": 0.224,
+          "r2_restricted": 0.934,
+          "r2_full": 0.935,
+          "n": 1089
+        }
+      },
+      "pricing_neg_ewm7": {
+        "no_results_control": {
+          "F": 0.92,
+          "p": 0.486,
+          "r2_restricted": 0.894,
+          "r2_full": 0.894,
+          "n": 1089
+        },
+        "with_results_control": {
+          "F": 1.05,
+          "p": 0.395,
+          "r2_restricted": 0.934,
+          "r2_full": 0.935,
+          "n": 1089
+        }
+      }
+    },
+    "C_local_projection_joy_h1": [
+      -0.0097,
+      -0.0253,
+      0.0059
+    ],
+    "D1_shop_forecast": {
+      "test_days": 730,
+      "calendar+results": {
+        "MAE": 708.1,
+        "MAPE_pct": 9.82
+      },
+      "+ sentiment": {
+        "MAE": 733.0,
+        "MAPE_pct": 10.58,
+        "MAE_reduction": -24.9,
+        "MAE_reduction_pct": -3.52,
+        "reduction_95ci": [
+          -65.2,
+          3.4
+        ],
+        "DM_t": -1.34,
+        "DM_p": 0.18
+      },
+      "+ VADER sentiment": {
+        "MAE": 717.0,
+        "MAPE_pct": 9.89,
+        "MAE_reduction": -8.9,
+        "MAE_reduction_pct": -1.26,
+        "reduction_95ci": [
+          -13.6,
+          0.3
+        ],
+        "DM_t": -1.33,
+        "DM_p": 0.183
+      },
+      "+ hidden mood (ceiling)": {
+        "MAE": 717.9,
+        "MAPE_pct": 9.91,
+        "MAE_reduction": -9.9,
+        "MAE_reduction_pct": -1.39,
+        "reduction_95ci": [
+          -14.8,
+          0.7
+        ],
+        "DM_t": -1.27,
+        "DM_p": 0.203
+      }
+    },
+    "D2_ticket_forecast": {
+      "test_matches": 46,
+      "fixture+form": {
+        "MAE": 710.0
+      },
+      "+ sentiment at open": {
+        "MAE": 728.0,
+        "MAE_reduction": -17.0,
+        "reduction_95ci": [
+          -99.0,
+          48.0
+        ]
+      },
+      "+ hidden mood (ceiling)": {
+        "MAE": 769.0,
+        "MAE_reduction": -59.0,
+        "reduction_95ci": [
+          -150.0,
+          22.0
+        ]
+      }
+    },
+    "D2_explanatory_ols": {
+      "sent_mean_window": {
+        "coef": 2726.7,
+        "p": 7.44e-11
+      },
+      "pricing_neg_window": {
+        "coef": 4703.1,
+        "p": 0.135
+      },
+      "form_at_open": {
+        "coef": 94.7,
+        "p": 0.00382
+      }
+    }
+  }
+}

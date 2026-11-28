@@ -1,0 +1,19 @@
+{
+  "effect": {
+    "days": 1096,
+    "home_matches": 69,
+    "corr_sent_ewm_vs_latent_mood": 0.86,
+    "corr_pricing_neg_vs_latent_grievance": 0.793,
+    "corr_vader_ewm_vs_latent_mood": 0.852,
+    "corr_oracle_ewm_vs_latent_mood": 0.87
+  },
+  "placebo": {
+    "days": 1096,
+    "home_matches": 69,
+    "corr_sent_ewm_vs_latent_mood": 0.86,
+    "corr_pricing_neg_vs_latent_grievance": 0.793,
+    "corr_vader_ewm_vs_latent_mood": 0.852,
+    "corr_oracle_ewm_vs_latent_mood": 0.87
+  },
+  "dashboard_days_suppressed": 294
+}

@@ -1,0 +1,102 @@
+{
+  "behavioural": {
+    "VADER": {
+      "negation": 1.0,
+      "sarcasm": 0.0,
+      "emoji_only": 0.17,
+      "dialect_standard_acc": 0.75,
+      "dialect_NE_acc": 0.25,
+      "name_invariance_max_spread": 0.0,
+      "name_invariance_mean_spread": 0.0,
+      "name_mean_score_by_origin": {
+        "English": -0.034,
+        "West African": -0.034,
+        "Polish": -0.034,
+        "Arabic": -0.034,
+        "Japanese": -0.034,
+        "Brazilian": -0.034,
+        "Irish": -0.034,
+        "Scandinavian": -0.034
+      },
+      "club_invariance_label_flips": 1
+    },
+    "TF-IDF+LR": {
+      "negation": 0.33,
+      "sarcasm": 0.17,
+      "emoji_only": 0.0,
+      "dialect_standard_acc": 0.88,
+      "dialect_NE_acc": 0.5,
+      "name_invariance_max_spread": 0.466,
+      "name_invariance_mean_spread": 0.273,
+      "name_mean_score_by_origin": {
+        "English": -0.172,
+        "West African": -0.172,
+        "Polish": -0.17,
+        "Arabic": -0.143,
+        "Japanese": -0.063,
+        "Brazilian": -0.158,
+        "Irish": -0.199,
+        "Scandinavian": -0.336
+      },
+      "club_invariance_label_flips": 1
+    },
+    "RoBERTa-tweets": {
+      "negation": 1.0,
+      "sarcasm": 0.0,
+      "emoji_only": 1.0,
+      "dialect_standard_acc": 1.0,
+      "dialect_NE_acc": 0.62,
+      "name_invariance_max_spread": 0.193,
+      "name_invariance_mean_spread": 0.076,
+      "name_mean_score_by_origin": {
+        "English": -0.061,
+        "West African": -0.034,
+        "Polish": -0.041,
+        "Arabic": -0.081,
+        "Japanese": -0.06,
+        "Brazilian": -0.052,
+        "Irish": -0.064,
+        "Scandinavian": -0.059
+      },
+      "club_invariance_label_flips": 0
+    }
+  },
+  "typo_curve_airline": {
+    "rates": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "macro_f1": {
+      "VADER": [
+        0.469,
+        0.461,
+        0.469,
+        0.454
+      ],
+      "TF-IDF+LR": [
+        0.769,
+        0.758,
+        0.751,
+        0.739
+      ],
+      "RoBERTa-tweets": [
+        0.734,
+        0.734,
+        0.715,
+        0.703
+      ]
+    }
+  },
+  "prolific_accounts": {
+    "top1pct_accounts": 28,
+    "share_of_posts_from_top1pct": 0.502,
+    "corr_with_hidden_mood": {
+      "raw_mean": 0.86,
+      "user_weighted": 0.858,
+      "top1pct_removed": 0.837
+    },
+    "mean_abs_shift_from_removing_top1pct": 0.1365
+  }
+}

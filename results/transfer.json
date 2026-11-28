@@ -1,0 +1,36 @@
+{
+  "rugby_posts": 3547,
+  "VADER": {
+    "football_macro_f1": 0.732,
+    "rugby_macro_f1": 0.739,
+    "rugby_ci": [
+      0.724,
+      0.754
+    ],
+    "drop": -0.007
+  },
+  "TF-IDF+LR (football-trained)": {
+    "football_macro_f1": 1.0,
+    "rugby_macro_f1": 1.0,
+    "rugby_ci": [
+      1.0,
+      1.0
+    ],
+    "drop": 0.0
+  },
+  "RoBERTa-tweets (zero-shot)": {
+    "football_macro_f1": 0.907,
+    "rugby_macro_f1": 0.915,
+    "rugby_ci": [
+      0.906,
+      0.924
+    ],
+    "drop": -0.008
+  },
+  "rugby_corr_sentiment_ewm_vs_hidden_mood": 0.768,
+  "real_text_transfer_airline_test": {
+    "TF-IDF+LR trained on synthetic fan posts": 0.366,
+    "TF-IDF+LR trained on airline tweets (in-domain)": 0.769,
+    "RoBERTa-tweets (zero-shot)": 0.735
+  }
+}

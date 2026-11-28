@@ -1,0 +1,8 @@
+{
+  "posts": 28815,
+  "raw_posts_with_pii": 1800,
+  "clean_posts_with_pii": 0,
+  "distinct_pseudonyms": 2877,
+  "spam_precision": 1.0,
+  "spam_recall": 0.993
+}

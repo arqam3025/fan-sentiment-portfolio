@@ -1,0 +1,207 @@
+{
+  "A_airline": {
+    "class_balance": {
+      "negative": 0.627,
+      "neutral": 0.212,
+      "positive": 0.162
+    },
+    "VADER": {
+      "n": 2928,
+      "accuracy": 0.503,
+      "macro_f1": 0.469,
+      "per_class_f1": {
+        "negative": 0.608,
+        "neutral": 0.361,
+        "positive": 0.437
+      },
+      "macro_f1_95ci": [
+        0.451,
+        0.487
+      ]
+    },
+    "TF-IDF+LR (airline-trained)": {
+      "n": 2928,
+      "accuracy": 0.817,
+      "macro_f1": 0.769,
+      "per_class_f1": {
+        "negative": 0.888,
+        "neutral": 0.656,
+        "positive": 0.763
+      },
+      "macro_f1_95ci": [
+        0.752,
+        0.786
+      ]
+    },
+    "RoBERTa-tweets": {
+      "n": 2928,
+      "accuracy": 0.767,
+      "macro_f1": 0.735,
+      "per_class_f1": {
+        "negative": 0.842,
+        "neutral": 0.582,
+        "positive": 0.78
+      },
+      "macro_f1_95ci": [
+        0.718,
+        0.751
+      ]
+    }
+  },
+  "B_fifa": {
+    "n": 5000,
+    "label_balance": {
+      "positive": 0.375,
+      "neutral": 0.373,
+      "negative": 0.252
+    },
+    "agreement_kappa_with_provided_labels": {
+      "VADER": 0.363,
+      "RoBERTa-tweets": 0.995,
+      "TF-IDF+LR (airline-trained)": 0.329,
+      "TextBlob": 0.26
+    },
+    "agreement_accuracy_with_provided_labels": {
+      "VADER": 0.586,
+      "RoBERTa-tweets": 0.996,
+      "TF-IDF+LR (airline-trained)": 0.548,
+      "TextBlob": 0.523
+    }
+  },
+  "C_synthetic": {
+    "VADER": {
+      "n": 9285,
+      "accuracy": 0.734,
+      "macro_f1": 0.732,
+      "per_class_f1": {
+        "negative": 0.735,
+        "neutral": 0.698,
+        "positive": 0.763
+      },
+      "macro_f1_95ci": [
+        0.723,
+        0.741
+      ],
+      "accuracy_by_slice": {
+        "plain": 0.746,
+        "sarcasm": 0.0,
+        "negation": 0.84,
+        "dialect": 0.71,
+        "forum (long)": 0.715
+      }
+    },
+    "TF-IDF+LR (airline-trained)": {
+      "n": 9285,
+      "accuracy": 0.614,
+      "macro_f1": 0.611,
+      "per_class_f1": {
+        "negative": 0.628,
+        "neutral": 0.579,
+        "positive": 0.627
+      },
+      "macro_f1_95ci": [
+        0.602,
+        0.621
+      ],
+      "accuracy_by_slice": {
+        "plain": 0.631,
+        "sarcasm": 0.008,
+        "negation": 0.32,
+        "dialect": 0.598,
+        "forum (long)": 0.604
+      }
+    },
+    "TF-IDF+LR (fan-trained)": {
+      "n": 9285,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class_f1": {
+        "negative": 1.0,
+        "neutral": 1.0,
+        "positive": 1.0
+      },
+      "macro_f1_95ci": [
+        1.0,
+        1.0
+      ],
+      "accuracy_by_slice": {
+        "plain": 1.0,
+        "sarcasm": 1.0,
+        "negation": 1.0,
+        "dialect": 1.0,
+        "forum (long)": 1.0
+      }
+    },
+    "RoBERTa-tweets": {
+      "n": 9285,
+      "accuracy": 0.906,
+      "macro_f1": 0.907,
+      "per_class_f1": {
+        "negative": 0.88,
+        "neutral": 0.933,
+        "positive": 0.908
+      },
+      "macro_f1_95ci": [
+        0.901,
+        0.913
+      ],
+      "accuracy_by_slice": {
+        "plain": 0.933,
+        "sarcasm": 0.0,
+        "negation": 0.723,
+        "dialect": 0.855,
+        "forum (long)": 0.96
+      }
+    },
+    "slice_sizes": {
+      "plain": 7626,
+      "sarcasm": 123,
+      "negation": 206,
+      "dialect": 1388,
+      "forum (long)": 2290
+    }
+  },
+  "D_emotion": {
+    "DistilRoBERTa-emotion (zero-shot)": {
+      "n": 9285,
+      "accuracy": 0.446,
+      "macro_f1": 0.424,
+      "per_class_f1": {
+        "anger": 0.175,
+        "disgust": 0.455,
+        "fear": 0.326,
+        "joy": 0.401,
+        "neutral": 0.514,
+        "sadness": 0.346,
+        "surprise": 0.752
+      },
+      "macro_f1_95ci": [
+        0.414,
+        0.435
+      ]
+    },
+    "TF-IDF+LR (fan-trained)": {
+      "n": 9285,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class_f1": {
+        "anger": 1.0,
+        "disgust": 1.0,
+        "fear": 1.0,
+        "joy": 1.0,
+        "neutral": 1.0,
+        "sadness": 1.0,
+        "surprise": 1.0
+      },
+      "macro_f1_95ci": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "E_survey": {
+    "n": 1800,
+    "spearman_satisfaction_vs_RoBERTa": 0.802,
+    "spearman_satisfaction_vs_VADER": 0.651
+  }
+}
