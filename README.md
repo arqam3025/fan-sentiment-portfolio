@@ -108,6 +108,12 @@ The structured measure supports the unstructured one.
 | BERTopic, k-means (k=7) | 0.16 | 0.10 | 0.39 |
 | **Zero-shot themes** (nearest club-defined theme description in embedding space) | 0.39 | **0.46** | **0.68** |
 
+The two BERTopic rows move by a few points between runs, even with fixed
+seeds, because UMAP and HDBSCAN are sensitive to tiny floating-point
+differences in the GPU embeddings. A fresh clone run gave 0.40 (HDBSCAN, 164
+topics, 21% outliers) and 0.41 (k-means). The LDA and zero-shot rows, and every
+other result in this README, reproduced exactly.
+
 - **All three unsupervised methods are modest** (39–49% of posts correctly
   named), and BERTopic does not beat LDA on this text. Clustering sentence
   embeddings groups posts **by tone as much as by subject** ("furious about the
